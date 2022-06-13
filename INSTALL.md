@@ -68,7 +68,7 @@ nvm install 9.0.0
 
 and then re run your node running command, which would be something like this 
 
-```
+```bash
 nvm install 9.0.0 // let this run and install 
 then 
 node bin/smellycoin -a 0.0.0.0 --port 3001 --peers (whatever peers here)
